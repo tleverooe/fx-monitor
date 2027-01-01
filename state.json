@@ -1,1 +1,1 @@
-{"receivers":{"email-0":{"day":"2027-01-01","attempts":2,"last_attempt":"2027-01-01T10:56:16.132235+08:00","last_daily_attempt":"2027-01-01","daily":"2027-01-01","below_targets":["AUD:4.425","AUD:4.437"],"AUD-7":"2027-01-01","AUD-30":"2026-12-17"}}}
+{"receivers":{"email-0":{"day":"2027-01-02","attempts":0,"last_attempt":"2027-01-01T10:56:16.132235+08:00","last_daily_attempt":"2027-01-01","daily":"2027-01-01","below_targets":["AUD:4.425","AUD:4.437"],"AUD-7":"2027-01-01","AUD-30":"2026-12-17"}}}
